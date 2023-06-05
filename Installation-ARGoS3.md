@@ -16,6 +16,16 @@ ARGoS is a physics-based simulator designed to simulate large-scale robot swarms
 
 ## Installation : Linux
 
+The installation procedure is a copy-paste available on the official GitHub repository of Carlo Pinciroli, the creator of the ARGoS3 simulator : https://github.com/ilpincy/argos3
+
+$ sudo apt-get install cmake libfreeimage-dev libfreeimageplus-dev \
+  qt5-default freeglut3-dev libxi-dev libxmu-dev liblua5.3-dev \
+  lua5.3 doxygen graphviz libgraphviz-dev asciidoc
+
+1. Install all of the necessary requirements : 
+
+
+
 ## Installation : Mac OS
 
 
